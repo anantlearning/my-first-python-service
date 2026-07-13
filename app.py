@@ -5,7 +5,8 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return "Hello World! My Python web service is officially live!"
+    text = 'Giddduuubbbb'
+    return text
 
 if __name__ == '__main__':
     # Cloud providers give us a dynamic port via environment variables
